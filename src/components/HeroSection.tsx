@@ -72,7 +72,7 @@ export function HeroSection({ activeRegion }: HeroSectionProps) {
                     {WHATSAPP_DISPLAY}
                   </a>
                 </span>
-                <span aria-hidden="true" className="text-[#C9C4BA]">·</span>
+                <span aria-hidden="true" className="hidden sm:inline text-[#C9C4BA]">·</span>
                 <span className="whitespace-nowrap">Penulis Blog: Doni Manason</span>
               </p>
             </div>

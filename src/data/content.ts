@@ -1,12 +1,18 @@
+import heroKingMassageImg from '../assets/images/hero_king_massage_1798029203544.jpg';
+import serviceTraditionalImg from '../assets/images/service_traditional_massage_1798029204945.jpg';
+import articleHotelImg from '../assets/images/article_jakarta_relaxation_1798029205648.jpg';
+import therapist1Img from '../assets/images/therapist_portrait_1_1798029204999.jpg';
+import therapist2Img from '../assets/images/therapist_portrait_2_1798029205739.jpg';
+import therapist3Img from '../assets/images/therapist_portrait_3_1798029206277.jpg';
 import type {
   ArticleItem,
   RegionInfo,
   TherapistItem,
 } from '../utils/massage';
 
-export const HERO_IMAGE = '/src/assets/images/hero_king_massage_1798029203544.jpg';
-export const SERVICE_IMAGE = '/src/assets/images/service_traditional_massage_1798029204945.jpg';
-export const ARTICLE_HOTEL_IMAGE = '/src/assets/images/article_jakarta_relaxation_1798029205648.jpg';
+export const HERO_IMAGE = heroKingMassageImg;
+export const SERVICE_IMAGE = serviceTraditionalImg;
+export const ARTICLE_HOTEL_IMAGE = articleHotelImg;
 
 export interface ServicePackage {
   id: string;
@@ -193,7 +199,7 @@ export const THERAPISTS: TherapistItem[] = [
     specialty: 'Traditional Massage & Aromatherapy',
     regions: ['jakarta-pusat', 'jakarta-selatan', 'jakarta-timur'],
     schedule: 'Bertugas 24 Jam (Shift Fleksibel)',
-    photo: '/src/assets/images/therapist_portrait_1_1798029204999.jpg',
+    photo: therapist1Img,
     alt: 'Potret profesional terapis King Massage Jakarta Nadia Sari mengenakan seragam linen hijau sage',
     bio: 'Berpengalaman melayani tamu hotel di Menteng, Thamrin, dan SCBD dengan teknik tekanan halus hingga sedang yang konsisten.',
   },
@@ -204,7 +210,7 @@ export const THERAPISTS: TherapistItem[] = [
     specialty: 'Pijat Relaksasi & Reflexology',
     regions: ['jakarta-pusat', 'jakarta-barat', 'jakarta-utara'],
     schedule: 'Bertugas 24 Jam (Shift Fleksibel)',
-    photo: '/src/assets/images/therapist_portrait_2_1798029205739.jpg',
+    photo: therapist2Img,
     alt: 'Potret profesional terapis King Massage Jakarta Rina Pratiwi memegang handuk katun putih bersih',
     bio: 'Dikenal teliti pada titik refleksi kaki, bahu, dan leher. Sering melayani panggilan apartemen di Kemayoran, Grogol, dan Kelapa Gading.',
   },
@@ -215,7 +221,7 @@ export const THERAPISTS: TherapistItem[] = [
     specialty: 'Deep Tissue & Totok Wajah',
     regions: ['jakarta-pusat', 'jakarta-selatan', 'jakarta-barat', 'jakarta-timur', 'jakarta-utara'],
     schedule: 'Bertugas 24 Jam (Shift Fleksibel)',
-    photo: '/src/assets/images/therapist_portrait_3_1798029206277.jpg',
+    photo: therapist3Img,
     alt: 'Potret profesional terapis King Massage Jakarta Wulan Kartika mengenakan seragam linen arang',
     bio: 'Terapis senior dengan penguasaan teknik deep tissue untuk meredakan pegal kronis pekerja kantor serta totok wajah yang menenangkan.',
   },
