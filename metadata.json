@@ -1,0 +1,6 @@
+{
+  "name": "King Massage Jakarta Pusat — Blog & Layanan 24 Jam",
+  "description": "Blog resmi dan layanan pijat panggilan King Massage Jakarta Pusat 24 jam dari subdomain massage.my.id. Gratis transportasi, bebas pilih foto terapis, artikel berita oleh Doni Manason untuk 5 wilayah Jakarta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
